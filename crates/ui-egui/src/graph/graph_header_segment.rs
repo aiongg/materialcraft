@@ -43,7 +43,7 @@ impl GraphHeaderSegment {
         let tone = match owner {
             Some(node) => NodePalette::from_style(cx).tone(node),
             None if self.graph.get(session).is_ok_and(|graph| graph.function.is_some()) => Rgba::WHITE,
-            None => cx.tokens.color.line.outline,
+            None => cx.tokens.color.line.button_edge,
         };
 
         let ink = craft_theme::ensure_contrast(tone, cx.tokens.color.surface.chrome, craft_theme::non_text_contrast_min(cx.contrast()));

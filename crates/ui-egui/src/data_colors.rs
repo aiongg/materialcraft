@@ -44,7 +44,7 @@ impl ViewportInk {
             selection: Rgba::rgb(0xff, 0x9a, 0x2e),
             light: Rgba::rgb(0xff, 0xff, 0xff),
             grid: Rgba([0xa0, 0xa0, 0xa0, 96]),
-            accent: tokens.color.accent.solid,
+            accent: tokens.color.accent.indicator,
         }
     }
 }
